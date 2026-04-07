@@ -1,0 +1,7 @@
+[install]
+registry = "https://registry.npmjs.org"
+
+[install.cache]
+dir = ".bun-cache"
+disable = false
+disableManifest = false

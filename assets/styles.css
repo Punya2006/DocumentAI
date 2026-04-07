@@ -1,0 +1,11 @@
+﻿:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f3efe6;
+}
+
+.radix-themes {
+  --default-font-family: 'Trebuchet MS', 'Segoe UI Variable', sans-serif;
+}
